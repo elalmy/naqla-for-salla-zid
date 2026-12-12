@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="sz-bg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#5b21b6"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="sz-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="sz-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="url(#sz-bg)"/>
+  <!-- Storefront Awning -->
+  <path d="M62 84 L138 84 L148 108 L52 108 Z" fill="#ffffff"/>
+  <rect x="64" y="114" width="72" height="54" rx="8" fill="#ede9fe"/>
+  <rect x="82" y="132" width="22" height="36" rx="4" fill="#4c1d95"/>
+  <!-- WooCommerce Diamond Cube -->
+  <polygon points="178,76 212,96 178,116 144,96" fill="#ffffff"/>
+  <polygon points="144,102 175,120 175,154 144,136" fill="#ddd6fe"/>
+  <polygon points="212,102 181,120 181,154 212,136" fill="#c4b5fd"/>
+  <!-- Golden Transfer Bridge Arrow -->
+  <path d="M98 184 C128 206 164 198 184 170" fill="none" stroke="url(#sz-gold)" stroke-width="11" stroke-linecap="round" filter="url(#sz-glow)"/>
+  <polygon points="194,154 194,184 168,172" fill="#fbbf24"/>
+</svg>
