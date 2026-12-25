@@ -1,4 +1,4 @@
-<a href="https://ahmed-abdelhamed.com/naqla-for-salla-zid/"><img src=".wordpress-org/banner-1544x500.png" alt="Naqla Store Migrator for Salla and Zid"></a>
+<a href="https://ahmed-abdelhamed.com/en/naqla-for-salla-zid/"><img src=".wordpress-org/banner-1544x500.png" alt="Naqla Store Migrator for Salla and Zid"></a>
 
 # Naqla Store Migrator for Salla and Zid
 
@@ -10,7 +10,7 @@
 
 Moves a Salla or Zid store to WooCommerce from the raw Excel or CSV export, with the Arabic text repaired on the way in.
 
-**[Product page](https://ahmed-abdelhamed.com/naqla-for-salla-zid/)** · **[All my products](https://ahmed-abdelhamed.com/products/)** · **[About the author](https://ahmed-abdelhamed.com/about/)**
+**[Product page](https://ahmed-abdelhamed.com/en/naqla-for-salla-zid/)** · **[All my products](https://ahmed-abdelhamed.com/en/products/)** · **[About the author](https://ahmed-abdelhamed.com/en/about/)**
 
 ## Why this plugin
 
@@ -75,9 +75,9 @@ Files are processed inside your WordPress site. The only outgoing requests downl
 
 ## Author
 
-Built by **[Ahmed Abdelhamed](https://ahmed-abdelhamed.com/about/)**, a media buyer and WordPress developer. This plugin is one of the [products and free tools](https://ahmed-abdelhamed.com/products/) I build from problems I meet in client work.
+Built by **[Ahmed Abdelhamed](https://ahmed-abdelhamed.com/en/about/)**, a media buyer and WordPress developer. This plugin is one of the [products and free tools](https://ahmed-abdelhamed.com/en/products/) I build from problems I meet in client work.
 
-Found a bug or have an idea? [Open an issue](https://github.com/elalmy/naqla-for-salla-zid/issues). For guides and details, see the [Naqla Store Migrator for Salla and Zid page](https://ahmed-abdelhamed.com/naqla-for-salla-zid/).
+Found a bug or have an idea? [Open an issue](https://github.com/elalmy/naqla-for-salla-zid/issues). For guides and details, see the [Naqla Store Migrator for Salla and Zid page](https://ahmed-abdelhamed.com/en/naqla-for-salla-zid/).
 
 ## License
 
